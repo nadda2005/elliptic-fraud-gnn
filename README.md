@@ -29,17 +29,17 @@
     <td align="center" width="33%">
       <h1>0.784</h1>
       <b>Random Forest PR-AUC</b><br>
-      <sub>No graph, and still the best.</sub>
+      <sub>No graph, still the best.</sub>
     </td>
     <td align="center" width="33%">
       <h1>1 of 3</h1>
-      <b>GNNs beat a graph-free MLP</b><br>
-      <sub>Only GraphSAGE. GCN and GAT do worse.</sub>
+      <b>GNNs beat the MLP</b><br>
+      <sub>Only GraphSAGE does.</sub>
     </td>
     <td align="center" width="33%">
       <h1>0.82 → 0.03</h1>
-      <b>Best F1 before and after t = 43</b><br>
-      <sub>Every model fails when fraud changes.</sub>
+      <b>Best F1 around t = 43</b><br>
+      <sub>Every model fails.</sub>
     </td>
   </tr>
 </table>
