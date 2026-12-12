@@ -28,8 +28,8 @@
   <tr>
     <td align="center" width="33%">
       <h1>0.784</h1>
-      <b>PR-AUC for the Random Forest</b><br>
-      <sub>The model that never sees the graph wins.</sub>
+      <b>Random Forest PR-AUC</b><br>
+      <sub>No graph, and still the best.</sub>
     </td>
     <td align="center" width="33%">
       <h1>1 of 3</h1>
