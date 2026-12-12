@@ -24,25 +24,9 @@
 
 <br>
 
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <h1>0.784</h1>
-      <b>Random Forest PR-AUC</b><br>
-      <sub>No graph, still the best.</sub>
-    </td>
-    <td align="center" width="33%">
-      <h1>1 of 3</h1>
-      <b>GNNs beat the MLP</b><br>
-      <sub>Only GraphSAGE does.</sub>
-    </td>
-    <td align="center" width="33%">
-      <h1>0.82 → 0.03</h1>
-      <b>Best F1 around t = 43</b><br>
-      <sub>Every model fails.</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="figures/summary.png" alt="Random Forest PR-AUC 0.784; only 1 of 3 GNNs beats a graph-free MLP; best F1 falls from 0.82 to 0.03 after t = 43" width="100%">
+</p>
 
 ## 📊 Results
 
@@ -116,7 +100,7 @@ elliptic-fraud-gnn/
 ├── results.csv              # test metrics, mean ± std per model
 ├── results_per_seed.csv     # every run: model, seed, threshold, metrics, training time
 ├── figures/                 # the charts in this README
-├── scripts/make_banner.py   # draws the banner from the real transaction graph
+├── scripts/                 # draw the banner (from the real graph) and the summary cards
 └── requirements.txt
 ```
 </details>
